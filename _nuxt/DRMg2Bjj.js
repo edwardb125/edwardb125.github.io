@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{bt as e,lt as t,nt as n,p as r,t as i}from"#entry";var a=t({__name:`[...slug]`,setup(t){return r({title:`Page not found`,robots:`noindex`}),(t,r)=>(e(),n(i,{"status-code":404}))}});export{a as default};
